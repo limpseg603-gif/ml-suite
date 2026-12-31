@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-25",
+  "real_samples": {
+    "envelope_01": "512034",
+    "envelope_02": "451450",
+    "envelope_03": "315301",
+    "envelope_04": "102601",
+    "envelope_05": "512034",
+    "note": "5 张真实手机拍信封；其中部分样张按项目要求加入训练（各 120-140 份增广），对其成绩属于训练内测试，不作为泛化证据"
+  },
+  "models": {
+    "detector.weights.h5": "v3 mix2 320 主模型（干净合成/摄像头）；新 read_code 下干净 test 700/700 = 100%",
+    "detector_realstyle.weights.h5": "写真风合成微调（stage1）；写真 val 92.67%，干净 val 99.33%",
+    "detector_real640.weights.h5": "640x480 实拍模型（stage2 续训）；真实 5 张整串全对；写真风留出 test 148/150 = 98.67%"
+  },
+  "pipeline": "上传 exif_transpose → 320/640 两模型 × 0/90/180/270 四方向 TTA → 按得分×版式先验（6 框位于左上：nx<=0.65,ny<=0.5）选最优 → 同行聚类 read_code → 阈值 0.30",
+  "api_regression_passed": "11/11：5 张真实正向 + r90/r270/r180 旋转 + EXIF=8 模拟 + 干净 test_00001",
+  "bugs_fixed": [
+    "multipart 上传未按 EXIF 方向摆正（横拍变竖）",
+    "1706 宽图直缩到 320×240 后字框仅 ~16px（模型看不到）",
+    "read_code 按全局分数取 6 被左下角假框挤掉真数字（改为同行聚类）",
+    "TTA 按得分选向时 180° 倒字更自信（04 图 810904 得分 3.55 > 正向 3.43，改为版式先验）"
+  ]
+}

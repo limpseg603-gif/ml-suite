@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+node_modules/
+dist/
+*.log
+*.db
+data/uploads/
+01_房价回归/models/
+02_水质分类/models/
+03_邮编检测/models/
+03_邮编检测/data/train*/
+03_邮编检测/data/val/
+03_邮编检测/data/test*/
+03_邮编检测/data/realstyle/

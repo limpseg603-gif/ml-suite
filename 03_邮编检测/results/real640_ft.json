@@ -1,0 +1,611 @@
+{
+  "init": "models/detector_real640.weights.h5",
+  "out": "models/detector_real640.weights.h5",
+  "n_train": 960,
+  "init_reals": [
+    {
+      "name": "envelope_02",
+      "gt": "451450",
+      "正向": {
+        "code": "451450",
+        "n": 6,
+        "conf": 0.654,
+        "ok": true
+      },
+      "左转90°": {
+        "code": "511111",
+        "n": 6,
+        "conf": 0.388,
+        "ok": false
+      },
+      "右转90°": {
+        "code": "111141",
+        "n": 6,
+        "conf": 0.419,
+        "ok": false
+      },
+      "倒置": {
+        "code": "054134",
+        "n": 6,
+        "conf": 0.641,
+        "ok": false
+      }
+    },
+    {
+      "name": "envelope_03",
+      "gt": "315301",
+      "正向": {
+        "code": "315301",
+        "n": 6,
+        "conf": 0.563,
+        "ok": true
+      },
+      "左转90°": {
+        "code": "111111",
+        "n": 6,
+        "conf": 0.38,
+        "ok": false
+      },
+      "右转90°": {
+        "code": "111111",
+        "n": 6,
+        "conf": 0.415,
+        "ok": false
+      },
+      "倒置": {
+        "code": "10556",
+        "n": 5,
+        "conf": 0.509,
+        "ok": false
+      }
+    },
+    {
+      "name": "envelope_04",
+      "gt": "102601",
+      "正向": {
+        "code": "540260",
+        "n": 6,
+        "conf": 0.624,
+        "ok": false
+      },
+      "左转90°": {
+        "code": "191151",
+        "n": 6,
+        "conf": 0.538,
+        "ok": false
+      },
+      "右转90°": {
+        "code": "119191",
+        "n": 6,
+        "conf": 0.496,
+        "ok": false
+      },
+      "倒置": {
+        "code": "119904",
+        "n": 6,
+        "conf": 0.646,
+        "ok": false
+      }
+    },
+    {
+      "name": "envelope_05",
+      "gt": "512034",
+      "正向": {
+        "code": "103484",
+        "n": 6,
+        "conf": 0.56,
+        "ok": false
+      },
+      "左转90°": {
+        "code": "111111",
+        "n": 6,
+        "conf": 0.336,
+        "ok": false
+      },
+      "右转90°": {
+        "code": "111111",
+        "n": 6,
+        "conf": 0.368,
+        "ok": false
+      },
+      "倒置": {
+        "code": "449171",
+        "n": 6,
+        "conf": 0.54,
+        "ok": false
+      }
+    },
+    {
+      "name": "envelope_01",
+      "gt": "512034",
+      "正向": {
+        "code": "512034",
+        "n": 6,
+        "conf": 0.634,
+        "ok": true
+      },
+      "左转90°": {
+        "code": "054581",
+        "n": 6,
+        "conf": 0.463,
+        "ok": false
+      },
+      "右转90°": {
+        "code": "135554",
+        "n": 6,
+        "conf": 0.412,
+        "ok": false
+      },
+      "倒置": {
+        "code": "740611",
+        "n": 6,
+        "conf": 0.521,
+        "ok": false
+      }
+    }
+  ],
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 1.0595,
+      "val_realstyle_acc": 0.9933,
+      "val_realstyle_err": 1,
+      "val_clean_acc": 0.5417,
+      "val_clean_err": 55,
+      "reals_ok": 2,
+      "reals_rot_ok": 0,
+      "reals_rot_total": 20,
+      "reals": [
+        {
+          "name": "envelope_02",
+          "gt": "451450",
+          "正向": {
+            "code": "451450",
+            "n": 6,
+            "conf": 0.624,
+            "ok": true
+          },
+          "左转90°": {
+            "code": "511111",
+            "n": 6,
+            "conf": 0.384,
+            "ok": false
+          },
+          "右转90°": {
+            "code": "114111",
+            "n": 6,
+            "conf": 0.48,
+            "ok": false
+          },
+          "倒置": {
+            "code": "034137",
+            "n": 6,
+            "conf": 0.604,
+            "ok": false
+          }
+        },
+        {
+          "name": "envelope_03",
+          "gt": "315301",
+          "正向": {
+            "code": "315303",
+            "n": 6,
+            "conf": 0.541,
+            "ok": false
+          },
+          "左转90°": {
+            "code": "111111",
+            "n": 6,
+            "conf": 0.437,
+            "ok": false
+          },
+          "右转90°": {
+            "code": "111111",
+            "n": 6,
+            "conf": 0.457,
+            "ok": false
+          },
+          "倒置": {
+            "code": "10556",
+            "n": 5,
+            "conf": 0.489,
+            "ok": false
+          }
+        },
+        {
+          "name": "envelope_04",
+          "gt": "102601",
+          "正向": {
+            "code": "302601",
+            "n": 6,
+            "conf": 0.587,
+            "ok": false
+          },
+          "左转90°": {
+            "code": "191151",
+            "n": 6,
+            "conf": 0.554,
+            "ok": false
+          },
+          "右转90°": {
+            "code": "141116",
+            "n": 6,
+            "conf": 0.541,
+            "ok": false
+          },
+          "倒置": {
+            "code": "810904",
+            "n": 6,
+            "conf": 0.624,
+            "ok": false
+          }
+        },
+        {
+          "name": "envelope_05",
+          "gt": "512034",
+          "正向": {
+            "code": "521032",
+            "n": 6,
+            "conf": 0.516,
+            "ok": false
+          },
+          "左转90°": {
+            "code": "111111",
+            "n": 6,
+            "conf": 0.359,
+            "ok": false
+          },
+          "右转90°": {
+            "code": "111110",
+            "n": 6,
+            "conf": 0.417,
+            "ok": false
+          },
+          "倒置": {
+            "code": "443171",
+            "n": 6,
+            "conf": 0.505,
+            "ok": false
+          }
+        },
+        {
+          "name": "envelope_01",
+          "gt": "512034",
+          "正向": {
+            "code": "512034",
+            "n": 6,
+            "conf": 0.691,
+            "ok": true
+          },
+          "左转90°": {
+            "code": "550584",
+            "n": 6,
+            "conf": 0.452,
+            "ok": false
+          },
+          "右转90°": {
+            "code": "113565",
+            "n": 6,
+            "conf": 0.473,
+            "ok": false
+          },
+          "倒置": {
+            "code": "340615",
+            "n": 6,
+            "conf": 0.588,
+            "ok": false
+          }
+        }
+      ],
+      "sec": 292.1
+    },
+    {
+      "epoch": 2,
+      "loss": 0.6485,
+      "val_realstyle_acc": 1.0,
+      "val_realstyle_err": 0,
+      "val_clean_acc": 0.5917,
+      "val_clean_err": 49,
+      "reals_ok": 2,
+      "reals_rot_ok": 0,
+      "reals_rot_total": 20,
+      "reals": [
+        {
+          "name": "envelope_02",
+          "gt": "451450",
+          "正向": {
+            "code": "451450",
+            "n": 6,
+            "conf": 0.629,
+            "ok": true
+          },
+          "左转90°": {
+            "code": "111111",
+            "n": 6,
+            "conf": 0.374,
+            "ok": false
+          },
+          "右转90°": {
+            "code": "111141",
+            "n": 6,
+            "conf": 0.384,
+            "ok": false
+          },
+          "倒置": {
+            "code": "034137",
+            "n": 6,
+            "conf": 0.563,
+            "ok": false
+          }
+        },
+        {
+          "name": "envelope_03",
+          "gt": "315301",
+          "正向": {
+            "code": "31530",
+            "n": 5,
+            "conf": 0.577,
+            "ok": false
+          },
+          "左转90°": {
+            "code": "111111",
+            "n": 6,
+            "conf": 0.414,
+            "ok": false
+          },
+          "右转90°": {
+            "code": "111111",
+            "n": 6,
+            "conf": 0.416,
+            "ok": false
+          },
+          "倒置": {
+            "code": "10555",
+            "n": 5,
+            "conf": 0.467,
+            "ok": false
+          }
+        },
+        {
+          "name": "envelope_04",
+          "gt": "102601",
+          "正向": {
+            "code": "302601",
+            "n": 6,
+            "conf": 0.563,
+            "ok": false
+          },
+          "左转90°": {
+            "code": "191151",
+            "n": 6,
+            "conf": 0.523,
+            "ok": false
+          },
+          "右转90°": {
+            "code": "111161",
+            "n": 6,
+            "conf": 0.482,
+            "ok": false
+          },
+          "倒置": {
+            "code": "810904",
+            "n": 6,
+            "conf": 0.599,
+            "ok": false
+          }
+        },
+        {
+          "name": "envelope_05",
+          "gt": "512034",
+          "正向": {
+            "code": "210384",
+            "n": 6,
+            "conf": 0.497,
+            "ok": false
+          },
+          "左转90°": {
+            "code": "111",
+            "n": 3,
+            "conf": 0.367,
+            "ok": false
+          },
+          "右转90°": {
+            "code": "111111",
+            "n": 6,
+            "conf": 0.378,
+            "ok": false
+          },
+          "倒置": {
+            "code": "441171",
+            "n": 6,
+            "conf": 0.469,
+            "ok": false
+          }
+        },
+        {
+          "name": "envelope_01",
+          "gt": "512034",
+          "正向": {
+            "code": "512034",
+            "n": 6,
+            "conf": 0.694,
+            "ok": true
+          },
+          "左转90°": {
+            "code": "5058",
+            "n": 4,
+            "conf": 0.536,
+            "ok": false
+          },
+          "右转90°": {
+            "code": "135555",
+            "n": 6,
+            "conf": 0.446,
+            "ok": false
+          },
+          "倒置": {
+            "code": "340161",
+            "n": 6,
+            "conf": 0.544,
+            "ok": false
+          }
+        }
+      ],
+      "sec": 282.5
+    },
+    {
+      "epoch": 3,
+      "loss": 0.5536,
+      "val_realstyle_acc": 0.9867,
+      "val_realstyle_err": 2,
+      "val_clean_acc": 0.5667,
+      "val_clean_err": 52,
+      "reals_ok": 4,
+      "reals_rot_ok": 0,
+      "reals_rot_total": 20,
+      "reals": [
+        {
+          "name": "envelope_02",
+          "gt": "451450",
+          "正向": {
+            "code": "451450",
+            "n": 6,
+            "conf": 0.615,
+            "ok": true
+          },
+          "左转90°": {
+            "code": "511111",
+            "n": 6,
+            "conf": 0.355,
+            "ok": false
+          },
+          "右转90°": {
+            "code": "111141",
+            "n": 6,
+            "conf": 0.361,
+            "ok": false
+          },
+          "倒置": {
+            "code": "034137",
+            "n": 6,
+            "conf": 0.548,
+            "ok": false
+          }
+        },
+        {
+          "name": "envelope_03",
+          "gt": "315301",
+          "正向": {
+            "code": "315301",
+            "n": 6,
+            "conf": 0.535,
+            "ok": true
+          },
+          "左转90°": {
+            "code": "11111",
+            "n": 5,
+            "conf": 0.423,
+            "ok": false
+          },
+          "右转90°": {
+            "code": "111111",
+            "n": 6,
+            "conf": 0.397,
+            "ok": false
+          },
+          "倒置": {
+            "code": "10555",
+            "n": 5,
+            "conf": 0.467,
+            "ok": false
+          }
+        },
+        {
+          "name": "envelope_04",
+          "gt": "102601",
+          "正向": {
+            "code": "102601",
+            "n": 6,
+            "conf": 0.571,
+            "ok": true
+          },
+          "左转90°": {
+            "code": "191151",
+            "n": 6,
+            "conf": 0.496,
+            "ok": false
+          },
+          "右转90°": {
+            "code": "112161",
+            "n": 6,
+            "conf": 0.461,
+            "ok": false
+          },
+          "倒置": {
+            "code": "810904",
+            "n": 6,
+            "conf": 0.592,
+            "ok": false
+          }
+        },
+        {
+          "name": "envelope_05",
+          "gt": "512034",
+          "正向": {
+            "code": "521034",
+            "n": 6,
+            "conf": 0.504,
+            "ok": false
+          },
+          "左转90°": {
+            "code": "11",
+            "n": 2,
+            "conf": 0.378,
+            "ok": false
+          },
+          "右转90°": {
+            "code": "111111",
+            "n": 6,
+            "conf": 0.347,
+            "ok": false
+          },
+          "倒置": {
+            "code": "443517",
+            "n": 6,
+            "conf": 0.476,
+            "ok": false
+          }
+        },
+        {
+          "name": "envelope_01",
+          "gt": "512034",
+          "正向": {
+            "code": "512034",
+            "n": 6,
+            "conf": 0.692,
+            "ok": true
+          },
+          "左转90°": {
+            "code": "0558",
+            "n": 4,
+            "conf": 0.539,
+            "ok": false
+          },
+          "右转90°": {
+            "code": "13555",
+            "n": 5,
+            "conf": 0.45,
+            "ok": false
+          },
+          "倒置": {
+            "code": "34061",
+            "n": 5,
+            "conf": 0.594,
+            "ok": false
+          }
+        }
+      ],
+      "sec": 289.3
+    }
+  ]
+}
