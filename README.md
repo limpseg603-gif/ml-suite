@@ -66,3 +66,7 @@ web/                      React 18 + Vite（LumiClay 设计令牌）
 02_水质分类/              数据、源码、指标 JSON、图表
 03_邮编检测/              源码（数据合成 / 模型 / 训练 / 解码 / 分析）、指标 JSON、图表
 ```
+
+## License
+
+[MIT](LICENSE) © 2026 沈屹涵
